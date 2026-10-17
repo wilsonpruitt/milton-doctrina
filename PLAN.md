@@ -209,7 +209,7 @@ Not a variorum.
 Bonaventure's deploy-scale analysis is measured and parked. **Milton does not go near those
 limits.** At ~150–200 chunks against Bonaventure's 2,012, every number scales down by roughly
 10×: expect a low-hundreds-of-megabytes build at most, a `content.json` of a few MB rather than
-55 MB, and no realistic OOM risk on the 8 GB machine under the 1 GB Node heap cap.
+55 MB, and no realistic OOM risk (none even on the old 8 GB Air; the Pro has a 4 GB heap).
 
 Use `--prebuilt` and `--archive=tgz` on deploy because they are the house recipe, not because
 this project needs them. **Do not re-open the static-export-vs-on-demand question here** — Milton
