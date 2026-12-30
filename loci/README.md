@@ -25,7 +25,7 @@ A shared Bible verse proves nothing alone. Claim a borrowing only on shared word
 4. Latin of a page: `python3 tools/loci-page-text.py w171 a138-140`. Page image: `tools/loci-page.sh w171`, into `raw/loci/pages/`. **Look at the page before marking P.**
 5. Write `loci/ddc-B-CC.md`: one line, the table, what is silent, the panel line. Commit.
 
-**Done:** II.i; I.i–I.xvi; I.xxii (18 of 50; 48% of the Latin by words, Bible quotations included). **Next: I.xvii.** Leads from the phrase matcher: I.xxv ¶17 (W 183); I.xxviii b ¶¶12, 17 (W 125, 133–4); I.xxx ¶¶12, 14 (W 8); II.vii ¶5 (A 333, named by Milton);
+**Done:** II.i; I.i–I.xxv (26 of 50; 57% of the Latin by words, Bible quotations included). **Next: I.xxvi.** Leads from the phrase matcher: I.xxviii b ¶¶12, 17 (W 125, 133–4); I.xxx ¶¶12, 14 (W 8); II.vii ¶5 (A 333, named by Milton);
 II.ix throughout (W 260–2); II.xiv ¶15, usury (W 273); II.xvii ¶24, war (W 258 bis).
 
 **Not yet done anywhere:** Kelley (Yale VI) and Oxford VIII, before any of this is printed as a discovery. Milton's *Logic* (1672).
@@ -44,6 +44,7 @@ In `raw/loci/partners/`, scan text only and rough: **they read the long s as f**
 | **Beza**, *Tractatio de Polygamia* (1587 printing, and a second copy) | "*At, inquit Beza*", I.x b ¶12. Written against **Ochino**, whose arguments it quotes | **Yes**, 2 Sam. xii. 8 and incest |
 | **Cameron**, *Opera*, 1658 | Named at I.xxvii b ¶13, on the whole Law abolished | Its index has the topic; that passage not found yet. **Found:** his argument against soul-sleep (I.xiii), in the lectures on Matthew |
 | **Zanchius**, *Opera* I, 1619 | Named 4 times; long quotation at I.xiv ¶18 | **Yes, found.** I.xiv ¶18 is Part II, Book II, ch. VII, col. 416 (leaf n234), as Milton says. The next column has a view like Milton's own. The other three places not yet looked for |
+| **Remonstrants**, *Apologia*, 1630; **Episcopius**, *Opera*, 1678 | *Theologi remonstrantes*, named with approval at I.xxv ¶26 | Searched for 1 John iii. 9: **not the source**. Wanted: *Acta et scripta synodalia*, 1620 |
 | **Acts of the Synod of Dort**, 1620 | For the list of complaints at I.iv c ¶2 | **Not found yet** |
 
 Already to hand: the Junius–Tremellius Bible (`tools/fetch-jt.sh`), whose notes he argues with at I.x; the Latin Fathers, in `~/patrologia/sources/pl`.

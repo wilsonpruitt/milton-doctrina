@@ -61,5 +61,7 @@ fetch beza-polygamia-1587 bim_early-english-books-1641-1700_beza-theodor_1587_0
 fetch beza-polygamia-b   bub_gb_yH8Nw9n_gAMC
 fetch cameron-1658       ioannisca00came
 fetch dort-1620          bub_gb_NVMmuCcrZ5kC
+fetch remonstrant-apologia-1630 ita-bnc-mag-00002734-001
+fetch episcopius-opera-1678 bim_early-english-books-1641-1700_opera-theologica-_episcopius-simon_1678_0
 cd ..
 echo "done — raw/loci/"
