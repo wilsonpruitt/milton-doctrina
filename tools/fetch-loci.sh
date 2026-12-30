@@ -41,4 +41,11 @@ for id in A96805 A25291 A66823; do   # Wolleb 1650 (Ross), Ames Marrow 1642, Wol
   curl -sL --max-time 120 -o "tcp/$id.xml" "https://raw.githubusercontent.com/textcreationpartnership/$id/master/$id.xml"
   [ -s "tcp/$id.xml" ] && echo "  got   tcp/$id.xml" || { rm -f "tcp/$id.xml"; echo "  FAIL  tcp/$id.xml"; }
 done
+echo "Page-by-page scan text (tools/loci-phrases.py, loci-page-text.py) -> raw/loci/xml/"
+mkdir -p xml
+for pair in "w1642 bim_early-english-books-1641-1700_compendium-theologi-_wolleb-john_1642" "a1629 bim_early-english-books-1475-1640_medulla-s-s-theologi-_ames-william_1629"; do
+  n=${pair%% *}; id=${pair#* }
+  [ -s "xml/$n.xml" ] && { echo "  have  xml/$n.xml"; continue; }
+  curl -sL --max-time 300 -o "xml/$n.xml" "https://archive.org/download/$id/${id}_djvu.xml" && echo "  got   xml/$n.xml"
+done
 echo "done — raw/loci/"

@@ -2,7 +2,7 @@
 
 One file per chapter, `ddc-B-CC.md`: PLAN §13.2 step 2, the evidence the loci panels and our own notes will rest on.
 Map of all 50 chapters: `index/loci-map.tsv`. Its `frame` column is **provisional**, made from openings and shared verses;
-only the chapters with a file here have been read through.
+only the chapters with a file here have been read through; where a file and the map differ, the file is right.
 
 **Texts.** Wolleb = *Compendium*, Cambridge **1642** (`raw/loci/wolleb-la-1642.txt`; scan leaf = page + 5).
 Ames = *Medulla*, London **1629** (`ames-la-1629.txt`; scan leaf = page + 11).
@@ -16,3 +16,17 @@ English from the keyed 1650 Ross and 1642 *Marrow* (`raw/loci/txt/`, made by `to
 
 A shared Bible verse proves nothing alone. Claim a borrowing only on shared words, a shared order, or a run of rare verses.
 `tools/loci-overlap.py 1-22 w-1-30` lists the shared verses for any pair.
+
+## How to do the next chapter
+
+1. `python3 tools/loci-milton.py 1-10` prints Milton's Latin with the quotations cut short.
+2. Read the Wolleb and Ames chapters named in `index/loci-map.tsv`, in `raw/loci/txt/`. Read them whole.
+3. `grep` the chapter in `index/loci-phrases.tsv` for shared wording, and run `tools/loci-overlap.py` for shared verses.
+4. Latin of a page: `python3 tools/loci-page-text.py w171 a138-140`. Page image: `tools/loci-page.sh w171`, into `raw/loci/pages/`. **Look at the page before marking P.**
+5. Write `loci/ddc-B-CC.md`: one line, the table, what is silent, the panel line. Commit.
+
+**Done:** II.i; I.i–I.ix; I.xxii (11 of 50). **Next: I.x.** Leads from the phrase matcher: I.x ¶24 and c ¶1 (Wolleb p. 269, mutual goodwill as the *form* of
+marriage, "as all admit"); I.xxv ¶17 (W 183); I.xxviii b ¶¶12, 17 (W 125, 133–4); I.xxx ¶¶12, 14 (W 8); II.vii ¶5 (A 333, named by Milton);
+II.ix throughout (W 262–4); II.xiv ¶15, usury (W 275); II.xvii ¶24, war (W 260).
+
+**Not yet done anywhere:** Kelley (Yale VI) and Oxford VIII, before any of this is printed as a discovery. Milton's *Logic* (1672).
