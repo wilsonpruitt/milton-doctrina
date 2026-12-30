@@ -241,3 +241,7 @@ Same recipe (`dpl_ALYRT7cxDxo6s2h4zUmKAkTHzUYN`), **123 overrides** (122 + the n
 ## Deployed 2026-09-30 (export) — `/export` now serves the 50/50 export
 
 Same recipe (`dpl_FVqdKo1v5z34E75dbpC5Nc5saeHT`), 123 overrides, rebuilt after the export refresh above (again outside the sandbox). Verified live: `/export` lists only the 2026-09-30 files, with no trace of 09-29. All three R2 links return 200 (`milton-doctrina-2026-09-30.jsonl.gz`, `milton-doctrina-txt-2026-09-30.tar.gz`, `README.md`). `/browse/1/6` and `.json`, and robots, return 200; an unknown path returns 404. The broken download link is fixed.
+
+## Deployed 2026-12-30 — Milton's Epistle (book 0)
+
+Same recipe (`dpl_Hqn4PgttqzcyAXeMxdJpJAq5rPTk`), **125 overrides** (123 + `/browse/0`, `/browse/0/0`), 51 sibling pairs. Ran once. ⚠ **`pnpm build` runs `build-export.mjs`**, so a local test build had already pointed the manifest at 2026-12-30 files that are not on R2. The manifest was set back to the live 2026-09-30 values (50 chapters, 238,443 words) and the site rebuilt with `next build` directly. **The R2 export does not include the Epistle;** refreshing it needs an upload and its own OK.
