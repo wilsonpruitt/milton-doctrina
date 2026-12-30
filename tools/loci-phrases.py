@@ -49,7 +49,8 @@ for tag, off in (('w1642', 5), ('a1629', 11)):
         txt = re.sub(r'[-=]\s+', '', ' '.join(ws))
         for raw in txt.split():
             n = ''.join(W.findall(norm(raw)))
-            stream.append((i - off, raw, fix(n) if len(n) > 2 else ''))
+            stream.append((i - off - (2 if tag == 'w1642' and i > 263 else 0), raw,  # pp. 257-8 are printed twice
+                            fix(n) if len(n) > 2 else ''))
     src[tag[0]] = stream
 sdf = collections.Counter()
 for t in src:

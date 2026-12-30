@@ -4,7 +4,7 @@ One file per chapter, `ddc-B-CC.md`: PLAN §13.2 step 2, the evidence the loci p
 Map of all 50 chapters: `index/loci-map.tsv`. Its `frame` column is **provisional**, made from openings and shared verses;
 only the chapters with a file here have been read through; where a file and the map differ, the file is right.
 
-**Texts.** Wolleb = *Compendium*, Cambridge **1642** (`raw/loci/wolleb-la-1642.txt`; scan leaf = page + 5).
+**Texts.** Wolleb = *Compendium*, Cambridge **1642** (`raw/loci/wolleb-la-1642.txt`; scan leaf = page + 5 to p. 258, **page + 7 from p. 259**, because pp. 257–8 are printed twice).
 Ames = *Medulla*, London **1629** (`ames-la-1629.txt`; scan leaf = page + 11).
 English from the keyed 1650 Ross and 1642 *Marrow* (`raw/loci/txt/`, made by `tools/loci-text.py`).
 - ⚠ **Do not use the 1657 Latin Wolleb.** Its title page says it was enlarged from Alexander Ross's annotations. In Ross's
@@ -25,9 +25,8 @@ A shared Bible verse proves nothing alone. Claim a borrowing only on shared word
 4. Latin of a page: `python3 tools/loci-page-text.py w171 a138-140`. Page image: `tools/loci-page.sh w171`, into `raw/loci/pages/`. **Look at the page before marking P.**
 5. Write `loci/ddc-B-CC.md`: one line, the table, what is silent, the panel line. Commit.
 
-**Done:** II.i; I.i–I.ix; I.xxii (11 of 50). **Next: I.x.** Leads from the phrase matcher: I.x ¶24 and c ¶1 (Wolleb p. 269, mutual goodwill as the *form* of
-marriage, "as all admit"); I.xxv ¶17 (W 183); I.xxviii b ¶¶12, 17 (W 125, 133–4); I.xxx ¶¶12, 14 (W 8); II.vii ¶5 (A 333, named by Milton);
-II.ix throughout (W 262–4); II.xiv ¶15, usury (W 275); II.xvii ¶24, war (W 260).
+**Done:** II.i; I.i–I.x; I.xxii (12 of 50). **Next: I.xi.** Leads from the phrase matcher: I.xxv ¶17 (W 183); I.xxviii b ¶¶12, 17 (W 125, 133–4); I.xxx ¶¶12, 14 (W 8); II.vii ¶5 (A 333, named by Milton);
+II.ix throughout (W 260–2); II.xiv ¶15, usury (W 273); II.xvii ¶24, war (W 258 bis).
 
 **Not yet done anywhere:** Kelley (Yale VI) and Oxford VIII, before any of this is printed as a discovery. Milton's *Logic* (1672).
 
@@ -41,7 +40,8 @@ In `raw/loci/partners/`, scan text only and rough: **they read the long s as f**
 | **Polanus**, *Syntagma*, 1655 printing | Quoted at I.xxvii b ¶¶15–16. The big system; first place to look for what is "in neither book" | **Yes.** *Non esse sub lege … non est non teneri obedientia legis*, word for word |
 | **Milton**, *Artis Logicæ*, 1672 | Third loci source (ruled) | Opened, not yet searched |
 | **Selden**, *Uxor Ebraica*, 1646 | Named at I.x c ¶7, on Deut. xxiv | Yes: the discussion is at p. 460 |
-| **Beza**, New Testament with notes, Cambridge 1642 (and 1588) | Named 9 times | Text there; notes not yet searched |
+| **Beza**, New Testament with notes, Cambridge 1642 (and 1588) | Named 9 times, once for the book below | Text there; notes not yet searched |
+| **Beza**, *Tractatio de Polygamia* (1587 printing, and a second copy) | "*At, inquit Beza*", I.x b ¶12. Written against **Ochino**, whose arguments it quotes | **Yes**, 2 Sam. xii. 8 and incest |
 | **Cameron**, *Opera*, 1658 | Named at I.xxvii b ¶13, on the whole Law abolished | Its index has the topic; passage not found yet |
 | **Zanchius**, *Opera* I, 1619 | Named 4 times; long quotation at I.xiv ¶18 | Right volume, it seems; quotation **not found yet** |
 | **Acts of the Synod of Dort**, 1620 | For the list of complaints at I.iv c ¶2 | **Not found yet** |
@@ -49,3 +49,5 @@ In `raw/loci/partners/`, scan text only and rough: **they read the long s as f**
 Already to hand: the Junius–Tremellius Bible (`tools/fetch-jt.sh`), whose notes he argues with at I.x; the Latin Fathers, in `~/patrologia/sources/pl`.
 **Not pulled, because he does not name them:** the Racovian Catechism, Crell, Episcopius, Curcellæus. He says in the Epistle that he had read no
 heretics; they matter for comparison, not as partners. Bucanus is named by the 2007 book only.
+
+**Read the Latin before quoting a word.** At I.x the English Wolleb has "indissoluble" and the English Ames "individual"; both Latins say *individua*.

@@ -57,6 +57,8 @@ fetch zanchius-1-1619    bub_gb_yz4ZdIFUo60C
 fetch selden-uxor-1646   bim_early-english-books-1641-1700_uxor-ebraica-_selden-john_1646
 fetch beza-nt-1642       bim_early-english-books-1641-1700_jesu-christi-domini-nost_beze-theodore-de_1642
 fetch beza-nt-1588       testamentvmnovvm00bzet
+fetch beza-polygamia-1587 bim_early-english-books-1641-1700_beza-theodor_1587_0
+fetch beza-polygamia-b   bub_gb_yH8Nw9n_gAMC
 fetch cameron-1658       ioannisca00came
 fetch dort-1620          bub_gb_NVMmuCcrZ5kC
 cd ..
