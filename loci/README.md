@@ -23,11 +23,12 @@ A shared Bible verse proves nothing alone. Claim a borrowing only on shared word
 1. `python3 tools/loci-milton.py 1-10` prints Milton's Latin with the quotations cut short.
 2. Read the Wolleb and Ames chapters named in `index/loci-map.tsv`, in `raw/loci/txt/`. Read them whole.
 3. `grep` the chapter in `index/loci-phrases.tsv` for shared wording, and run `tools/loci-overlap.py` for shared verses.
-4. Latin of a page: `python3 tools/loci-page-text.py w171 a138-140`. Page image: `tools/loci-page.sh w171`, into `raw/loci/pages/`. **Look at the page before marking P.**
+4. The notes alone: `tools/loci-notes.sh 1-26`. A phrase in a partner text, with its page image: `tools/partner-page.py <archive-id> <regex> --get`.
+   Latin of a page: `python3 tools/loci-page-text.py w171 a138-140`. Page image: `tools/loci-page.sh w171`, into `raw/loci/pages/`. **Look at the page before marking P.**
 5. Write `loci/ddc-B-CC.md`: one line, the table, what is silent, the panel line. Commit.
 
-**Done:** II.i; I.i–I.xxv (26 of 50; 57% of the Latin by words, Bible quotations included). **Next: I.xxvi.** Leads from the phrase matcher: I.xxviii b ¶¶12, 17 (W 125, 133–4); I.xxx ¶¶12, 14 (W 8); II.vii ¶5 (A 333, named by Milton);
-II.ix throughout (W 260–2); II.xiv ¶15, usury (W 273); II.xvii ¶24, war (W 258 bis).
+**Done: all 50 chapters** (2026-12-30). **What it adds up to: [`FINDINGS.md`](FINDINGS.md).** In Book II long paragraphs of Ames were read in shortened form, as each file says.
+**Next:** Milton's *Logic*; Kelley and Oxford VIII; then the panel lines go into the chunk headnotes in place of `Loci: pending M4`.
 
 **Not yet done anywhere:** Kelley (Yale VI) and Oxford VIII, before any of this is printed as a discovery. Milton's *Logic* (1672).
 
@@ -38,13 +39,13 @@ In `raw/loci/partners/`, scan text only and rough: **they read the long s as f**
 | Text | Why | Checked against Milton |
 |---|---|---|
 | **Placæus**, *Disputationes de testimoniis … e Veteri Testamento*, Saumur 1651 | Named at I.v h ¶¶2, 4. The Old Testament proofs of the Son's deity, against Socinus | **Yes.** His argument from Mal. iii. 1 and John the Baptist, as Milton reports it |
-| **Polanus**, *Syntagma*, 1655 printing | Quoted at I.xxvii b ¶¶15–16. The big system; first place to look for what is "in neither book" | **Yes.** *Non esse sub lege … non est non teneri obedientia legis*, word for word |
+| **Polanus**, *Syntagma*, 1655 printing | Quoted at I.xxvii b ¶¶15–16. The big system; first place to look for what is "in neither book" | **Yes.** VI.10, pp. 633–4 (leaves n690–691): not one sentence but the whole case, eleven "Antinomian" arguments and his answers |
 | **Milton**, *Artis Logicæ*, 1672 | Third loci source (ruled) | Opened, not yet searched |
 | **Selden**, *Uxor Ebraica*, 1646 | Named at I.x c ¶7, on Deut. xxiv | Yes: the discussion is at p. 460 |
 | **Beza**, New Testament with notes, Cambridge 1642 (and 1588) | Named 9 times, once for the book below | **Yes** at 2 Cor. v (I.xiii ¶17); he says half of what Milton cites him for. The other notes not yet searched |
 | **Beza**, *Tractatio de Polygamia* (1587 printing, and a second copy) | "*At, inquit Beza*", I.x b ¶12. Written against **Ochino**, whose arguments it quotes | **Yes**, 2 Sam. xii. 8 and incest |
-| **Cameron**, *Opera*, 1658 | Named at I.xxvii b ¶13, on the whole Law abolished | Its index has the topic; that passage not found yet. **Found:** his argument against soul-sleep (I.xiii), in the lectures on Matthew |
-| **Zanchius**, *Opera* I, 1619 | Named 4 times; long quotation at I.xiv ¶18 | **Yes, found.** I.xiv ¶18 is Part II, Book II, ch. VII, col. 416 (leaf n234), as Milton says. The next column has a view like Milton's own. The other three places not yet looked for |
+| **Cameron**, *Opera*, 1658 | Named at I.xxvii b ¶13, on the whole Law abolished | **Yes, found:** on Matt. xvi. 18–19, pp. 10–11 (leaves n46–47). He keeps the moral Law as a rule. **Also found:** his argument against soul-sleep (I.xiii), in the lectures on Matthew |
+| **Zanchius**, *Opera* I, 1619 | Named 4 times; long quotation at I.xiv ¶18 | **Yes, found.** I.xiv ¶18 is Part II, Book II, ch. VII, col. 416 (leaf n234), as Milton says. The next column has a view like Milton's own. The other three places are in **other volumes** (Ephesians commentary; *De fine sæculi*, "tom. vii"), not on disk |
 | **Remonstrants**, *Acta et scripta synodalia*, 1620 | *Theologi remonstrantes*, named with approval at I.xxv ¶26 (Sumner cites it) | **Yes, found**: *De Perseverantia*, pp. 323–4, 330. Google Books PDF, supplied by Wilson; no archive.org copy, so **not in `fetch-loci.sh`** |
 | **Remonstrants**, *Apologia*, 1630; **Episcopius**, *Opera*, 1678 | The same party, for comparison | Searched for 1 John iii. 9: not the source |
 | **Acts of the Synod of Dort**, 1620 | For the list of complaints at I.iv c ¶2 | **Not found yet** |

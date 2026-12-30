@@ -324,6 +324,7 @@ M3 is complete (50/50, deployed). The next session starts §6.2.
 > `tools/loci-overlap.py`). Step 2 started: format and method in `loci/README.md`, first chapter `loci/ddc-1-22.md`. **Two corrections
 > to §13.1:** Ames has **63** chapters (41 + 22), not 62; and the 1657 Latin Wolleb is enlarged from Ross's annotations, so it is
 > replaced by **Cambridge 1642** (and Ames by **1629**), both now in `tools/fetch-loci.sh`, with page offsets set.
+> **Step 2 reading finished 2026-12-30:** all 50 chapters, `loci/ddc-B-CC.md`; summary `loci/FINDINGS.md`. The panel lines are written there, not yet moved into the chunk headnotes.
 
 1. **Structural map** (Milton 50 × Wolleb 50 × Ames 62) from chapter titles and opening definitions, as a data file (e.g. `index/loci-map.tsv`: ddc chapter, Wolleb book.chapter, Ames book.chapter, confidence, note). About one session, and cheap enough for Sonnet if the TCP heads are extracted mechanically first. **Run this first: it firms up the cost of step 2.**
 2. **Per-chapter panel line**: Milton follows / extends / breaks, one line each, reading the Wolleb and Ames chapter beside our transcribed chapter and its headnote. This is judgment, so **Opus**. It replaces `*Loci: pending M4.*` in the chunk headnotes, or gets its own section; decide the format before writing 50 of them.
