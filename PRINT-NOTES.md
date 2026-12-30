@@ -253,7 +253,10 @@ who advised against printing, was the Remonstrant Limborch (p. 7).
 4. **OPEN: the voices, and the translation** (raised by Wilson, 2026-12-30). The book is a workbook in the form of a disputation, and Sumner
    gives every speaker one voice: the opponent's *inquis* ("you say") becomes "it will be objected", and passages from Wolleb and Ames read like
    Milton. Sample: `samples/i-22-voices.html` (I.xxii: Latin marked by voice, new translation, Sumner; built by `samples/build.py`). To decide:
-   a new translation for print, or Sumner with marks; which voices to mark; *justitia* as "justice" or "righteousness".
+   a new translation for print, or Sumner with marks; which voices to mark.
+   ***Justitia*: RULED by Wilson, 2026-12-30.** No fixed English. It falls under his "dikaisune rule" (Jeong, ruling 9): choose "righteousness" or
+   "justice" by context, and footnote the word at its first use in each chapter and wherever it leans the other way. *Justus* is kept as "just"
+   (our choice, to be confirmed) so that the link with *justify* can be seen.
    The site used to set the whole Latin column in italics, hiding Scripture; fixed 2026-12-30, local until the next deploy.
    Wilson, 2026-12-30: the site has little traffic and need not be kept as it is.
 3. **The *Logic* joins Wolleb and Ames** as a named source in the loci panels. Ruled by Wilson, 2026-12-29.
