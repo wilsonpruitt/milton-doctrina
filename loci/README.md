@@ -19,6 +19,7 @@ A shared Bible verse proves nothing alone. Claim a borrowing only on shared word
 
 ## How to do the next chapter
 
+0. **Read the notes in `chunks/ddc-B-CC.md` first.** Sumner and the 1825 Latin sometimes name the source already (I.xxv ¶26 did).
 1. `python3 tools/loci-milton.py 1-10` prints Milton's Latin with the quotations cut short.
 2. Read the Wolleb and Ames chapters named in `index/loci-map.tsv`, in `raw/loci/txt/`. Read them whole.
 3. `grep` the chapter in `index/loci-phrases.tsv` for shared wording, and run `tools/loci-overlap.py` for shared verses.
@@ -44,7 +45,8 @@ In `raw/loci/partners/`, scan text only and rough: **they read the long s as f**
 | **Beza**, *Tractatio de Polygamia* (1587 printing, and a second copy) | "*At, inquit Beza*", I.x b ¶12. Written against **Ochino**, whose arguments it quotes | **Yes**, 2 Sam. xii. 8 and incest |
 | **Cameron**, *Opera*, 1658 | Named at I.xxvii b ¶13, on the whole Law abolished | Its index has the topic; that passage not found yet. **Found:** his argument against soul-sleep (I.xiii), in the lectures on Matthew |
 | **Zanchius**, *Opera* I, 1619 | Named 4 times; long quotation at I.xiv ¶18 | **Yes, found.** I.xiv ¶18 is Part II, Book II, ch. VII, col. 416 (leaf n234), as Milton says. The next column has a view like Milton's own. The other three places not yet looked for |
-| **Remonstrants**, *Apologia*, 1630; **Episcopius**, *Opera*, 1678 | *Theologi remonstrantes*, named with approval at I.xxv ¶26 | Searched for 1 John iii. 9: **not the source**. Wanted: *Acta et scripta synodalia*, 1620 |
+| **Remonstrants**, *Acta et scripta synodalia*, 1620 | *Theologi remonstrantes*, named with approval at I.xxv ¶26 (Sumner cites it) | **Yes, found**: *De Perseverantia*, pp. 323–4, 330. Google Books PDF, supplied by Wilson; no archive.org copy, so **not in `fetch-loci.sh`** |
+| **Remonstrants**, *Apologia*, 1630; **Episcopius**, *Opera*, 1678 | The same party, for comparison | Searched for 1 John iii. 9: not the source |
 | **Acts of the Synod of Dort**, 1620 | For the list of complaints at I.iv c ¶2 | **Not found yet** |
 
 Already to hand: the Junius–Tremellius Bible (`tools/fetch-jt.sh`), whose notes he argues with at I.x; the Latin Fathers, in `~/patrologia/sources/pl`.
