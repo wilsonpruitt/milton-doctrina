@@ -254,7 +254,8 @@ who advised against printing, was the Remonstrant Limborch (p. 7).
    gives every speaker one voice: the opponent's *inquis* ("you say") becomes "it will be objected", and passages from Wolleb and Ames read like
    Milton. Sample: `samples/i-22-voices.html` (I.xxii: Latin marked by voice, new translation, Sumner; built by `samples/build.py`). To decide:
    a new translation for print, or Sumner with marks; which voices to mark; *justitia* as "justice" or "righteousness".
-   **Our site adds to the problem:** it sets the whole Latin column in italics, so Scripture is not told apart from Milton.
+   The site used to set the whole Latin column in italics, hiding Scripture; fixed 2026-12-30, local until the next deploy.
+   Wilson, 2026-12-30: the site has little traffic and need not be kept as it is.
 3. **The *Logic* joins Wolleb and Ames** as a named source in the loci panels. Ruled by Wilson, 2026-12-29.
 
 ---

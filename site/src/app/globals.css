@@ -309,7 +309,7 @@ a { color: inherit; text-decoration: none; }
 }
 .text-column[data-lang="la"] .chunk-text,
 .text-column[data-lang^="la-"] .chunk-text {
-  font-style: italic;
+  /* Roman, so that italics mark Scripture only, as in the 1825 (2026-12-30). */
   color: #4A2A1A;
   font-size: 15.5px;
   /* Loeb-style: the Latin sits looser than the English (1.85). Tried 2.05–2.4 on
