@@ -7,7 +7,7 @@ import { Illumination, CrossDivider, FleuronDivider } from "@/components/decorat
 // — a hardcoded "17 chapters" goes stale the first time a chunk lands.
 export default function HomePage() {
   const books = loadAllContent();
-  const totalChapters = books.reduce((n, b) => n + b.chapters.length, 0);
+  const totalChapters = books.reduce((n, b) => n + (b.id === 0 ? 0 : b.chapters.length), 0);
   const citations = (listing.total as number).toLocaleString();
 
   return (
@@ -52,11 +52,13 @@ export default function HomePage() {
         <Link key={book.id} href={`/browse/${book.id}`} className="card-link">
           <div className="card">
             <div style={{ display: "flex", alignItems: "flex-start", gap: "1rem" }}>
-              <Illumination size={44} letter={String(book.id)} />
+              <Illumination size={44} letter={book.id === 0 ? "P" : String(book.id)} />
               <div>
                 <h3 className="card-title">{book.title}</h3>
                 <p className="card-meta">
-                  {book.chapters.length} chapter{book.chapters.length !== 1 ? "s" : ""} published
+                  {book.id === 0
+                    ? "To all the churches of Christ"
+                    : `${book.chapters.length} chapters published`}
                 </p>
               </div>
             </div>
@@ -81,8 +83,8 @@ export default function HomePage() {
       <div className="card" style={{ cursor: "default", background: "rgba(61,19,8,0.04)" }}>
         <div className="section-title" style={{ marginTop: 0 }}>A Working Draft</div>
         <p className="body-text" style={{ marginBottom: 0 }}>
-          {totalChapters} of the fifty chapters are published. Book II is complete; Book I is in
-          progress, and its heaviest chapters are scheduled last. What this edition prints,
+          All {totalChapters} chapters are published in both languages, with Milton&rsquo;s opening
+          letter; the notes are still growing. What this edition prints,
           what it declines to correct, and why some citations are marked{" "}
           <em>not yet checked</em> are all set out in the{" "}
           <Link href="/about">About</Link> page.

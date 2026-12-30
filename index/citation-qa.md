@@ -1,11 +1,11 @@
 # Citation QA — read this, do not merely generate it
 
-14682 records · 194 unclassified · 6 out-of-range · 9 versification · 1023 divergence rows, 56 suspect
+14686 records · 194 unclassified · 6 out-of-range · 9 versification · 1023 divergence rows, 56 suspect
 
 ## Per-layer counts (M4-RUNBOOK §6.1 — a gap of more than a few percent is a bug)
 
-- `la` — 7348
-- `en-sumner` — 7334
+- `la` — 7350
+- `en-sumner` — 7336
 - spread: 14 records, 0.2%
 
 ## Unclassified — never a record with an invented target

@@ -97,7 +97,8 @@ export function SearchClient({ searchIndex }: { searchIndex: SearchEntry[] }) {
                     marginBottom: "0.25rem",
                   }}
                 >
-                  {r.bookTitle} &middot; Cap. {r.chapter}
+                  {r.bookTitle}
+                  {r.chapter !== 0 && <> &middot; Cap. {r.chapter}</>}
                 </p>
                 <h3
                   style={{

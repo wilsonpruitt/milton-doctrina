@@ -126,7 +126,9 @@ export default async function ScriptureBookPage({
                   </span>
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <Link href={l.url} className="card-title" style={{ fontSize: "14px" }}>
-                      Liber {l.bookNum === 1 ? "I" : "II"}, cap. {l.chapterNum}. {l.title}
+                      {l.bookNum === 0
+                        ? l.title
+                        : `Liber ${l.bookNum === 1 ? "I" : "II"}, cap. ${l.chapterNum}. ${l.title}`}
                     </Link>
 
                     {/* Where the layers print different numbers for this same verse, both

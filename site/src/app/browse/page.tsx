@@ -20,11 +20,13 @@ export default function BrowsePage() {
         <Link key={book.id} href={`/browse/${book.id}`} className="card-link">
           <div className="card">
             <div style={{ display: "flex", alignItems: "flex-start", gap: "1rem" }}>
-              <Illumination size={44} letter={String(book.id)} />
+              <Illumination size={44} letter={book.id === 0 ? "P" : String(book.id)} />
               <div>
                 <h3 className="card-title">{book.title}</h3>
                 <p className="card-meta">
-                  {book.chapters.length} chapter{book.chapters.length !== 1 ? "s" : ""} available
+                  {book.id === 0
+                    ? "To all the churches of Christ"
+                    : `${book.chapters.length} chapters available`}
                 </p>
               </div>
             </div>

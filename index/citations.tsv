@@ -1,4 +1,8 @@
 chunk_id	layer	section	para	seq	class	raw_text	book	chapter	verses	target	confidence	resolution	carried_from	divergence_id	pair_confidence	witness_target	divergence_class	divergence_why
+ddc-0-00	la	la	{¶8}	0	BOOK CH V-LIST	Rom. xvi. 17, 18.	Rom	16	17,18	Rom 16:17,18	high	book-named				Rom 16:17,18		
+ddc-0-00	la	la	{¶8}	1	BOOK CH V	Act. xxiv. 14.	Acts	24	14	Acts 24:14	high	book-named				Acts 24:14		
+ddc-0-00	en-sumner	en-sumner	{¶8}	0	BOOK CH V-LIST	Rom. xvi. 17, 18.	Rom	16	17,18	Rom 16:17,18	high	book-named				Rom 16:17,18		
+ddc-0-00	en-sumner	en-sumner	{¶8}	1	BOOK CH V	Acts xxiv. 14.	Acts	24	14	Acts 24:14	high	book-named				Acts 24:14		
 ddc-1-01	la	la	{¶3}	0	BOOK CH V	Matt. xi. 27.	Matt	11	27	Matt 11:27	high	book-named				Matt 11:27		
 ddc-1-01	la	la	{¶3}	1	BOOK CH V	Joan. i. 4.	John	1	4	John 1:4	high	book-named				John 1:4		
 ddc-1-01	la	la	{¶3}	2	— — V	et v. 9.	John	1	9	John 1:9	cross-layer	et-v-settled-by-english-layer	ddc-1-01:la:{¶3}:1			John 1:9		

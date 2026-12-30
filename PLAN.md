@@ -248,6 +248,9 @@ point, not be folded into this plan.
 
 ## 9. Print (deferred — sketch only)
 
+> **Superseded in part, 2026-12-29 (Wilson): THREE volumes, not two**, split I.i–xiii / I.xiv–xxxiii / Book II.
+> See `PRINT-NOTES.md` §3.2 and §6. The "no Greek or Hebrew problem" line below is also wrong (§1.4 there).
+
 Facing-page Latin/English via `~/wroot-press/_pipeline`, as `wroot-press/milton-doctrina/`.
 At 524 Latin pages a facing-page setting lands near 1,100 pages, so it is certainly a **two-volume
 set split at the book division** (Liber I / Liber II), which is also the natural intellectual
@@ -313,6 +316,9 @@ M3 is complete (50/50, deployed). The next session starts §6.2.
 `tools/fetch-loci.sh` now also pulls the three TCP XML files into `raw/loci/tcp/` (gitignored, regenerable). EEBO-TCP texts are public domain. The old English OCR files (`*-en-*.txt`) are superseded by TCP; keep them only as a fallback. ★ Ross's Wolleb has 50 chapters, the same count as DDC.
 
 ### 13.2 The work, in order
+
+> **Added 2026-12-29 (Wilson): Milton's own *Artis Logicæ* (1672) is a third loci source** beside Wolleb and
+> Ames. Starting list of links in `PRINT-NOTES.md` §2d. Quote it from the 1672 text, which is not yet on disk.
 
 1. **Structural map** (Milton 50 × Wolleb 50 × Ames 62) from chapter titles and opening definitions, as a data file (e.g. `index/loci-map.tsv`: ddc chapter, Wolleb book.chapter, Ames book.chapter, confidence, note). About one session, and cheap enough for Sonnet if the TCP heads are extracted mechanically first. **Run this first: it firms up the cost of step 2.**
 2. **Per-chapter panel line**: Milton follows / extends / breaks, one line each, reading the Wolleb and Ames chapter beside our transcribed chapter and its headnote. This is judgment, so **Opus**. It replaces `*Loci: pending M4.*` in the chunk headnotes, or gets its own section; decide the format before writing 50 of them.

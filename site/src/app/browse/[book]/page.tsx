@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { loadAllContent } from "@/lib/content";
+import { chapterHeading, loadAllContent } from "@/lib/content";
 import { Illumination, CrossDivider } from "@/components/decorations";
 
 export function generateStaticParams() {
@@ -20,7 +20,7 @@ export default async function BookPage({ params }: { params: Promise<{ book: str
       </Link>
 
       <div style={{ textAlign: "center", margin: "1.5rem 0 2rem" }}>
-        <Illumination size={60} letter={String(book.id)} />
+        <Illumination size={60} letter={book.id === 0 ? "P" : String(book.id)} />
         <h2 className="h2" style={{ fontSize: "22px", marginTop: "1rem" }}>
           {book.title}
         </h2>
@@ -37,7 +37,7 @@ export default async function BookPage({ params }: { params: Promise<{ book: str
           <Link key={ch.chapter} href={`/browse/${book.id}/${ch.chapter}`} className="card-link">
             <div className="card">
               <h3 className="card-title">
-                Cap. {ch.chapter}. {title}
+                {chapterHeading(ch.chapter, title)}
               </h3>
               {status && (
                 <p className="card-meta">

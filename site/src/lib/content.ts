@@ -58,9 +58,15 @@ export interface BookMeta {
 // DDC has only 2 books, no distinctio/articulus/quaestio nesting — this is
 // deliberately flatter than the Bonaventure Sentences data model.
 const BOOK_TITLES: Record<number, string> = {
+  0: "Præfatio: Milton’s Epistle", // front matter, printed before Liber I (La 1–6)
   1: "Liber I: De Cognitione Dei",
   2: "Liber II: De Dei Cultu",
 };
+
+/** "Cap. 5. De Filio Dei", or just the title for the preface, which has no chapter number. */
+export function chapterHeading(chapter: number, title: string): string {
+  return chapter === 0 ? title : `Cap. ${chapter}. ${title}`;
+}
 
 export function loadAllContent(): BookMeta[] {
   const chunks = contentData as Chunk[];

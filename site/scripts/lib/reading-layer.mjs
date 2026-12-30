@@ -23,6 +23,7 @@ const SOURCE_EDITION_EDITOR = "Charles Richard Sumner";
 const SOURCE_EDITION_YEAR = "1825";
 
 const BOOK_TITLES = {
+  0: "Præfatio: Milton’s Epistle",
   1: "Liber I: De Cognitione Dei",
   2: "Liber II: De Dei Cultu",
 };

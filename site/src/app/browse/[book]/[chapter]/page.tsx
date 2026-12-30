@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { loadAllContent } from "@/lib/content";
+import { chapterHeading, loadAllContent } from "@/lib/content";
 import { CrossDivider } from "@/components/decorations";
 import { TextReader } from "./text-reader";
 
@@ -100,7 +100,7 @@ export default async function ChapterPage({
       </Link>
 
       <h2 className="h2" style={{ fontSize: "22px", marginBottom: "0.25rem" }}>
-        Cap. {chapter.chapter}. {primaryTitle}
+        {chapterHeading(chapter.chapter, primaryTitle)}
       </h2>
       {secondaryTitle && (
         <p
