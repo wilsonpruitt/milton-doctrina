@@ -320,6 +320,11 @@ M3 is complete (50/50, deployed). The next session starts §6.2.
 > **Added 2026-12-29 (Wilson): Milton's own *Artis Logicæ* (1672) is a third loci source** beside Wolleb and
 > Ames. Starting list of links in `PRINT-NOTES.md` §2d. Quote it from the 1672 text, which is not yet on disk.
 
+> **Progress 2026-12-30.** Step 1 done: `index/loci-map.tsv`, with `index/loci-overlap.tsv` (shared verses, from
+> `tools/loci-overlap.py`). Step 2 started: format and method in `loci/README.md`, first chapter `loci/ddc-1-22.md`. **Two corrections
+> to §13.1:** Ames has **63** chapters (41 + 22), not 62; and the 1657 Latin Wolleb is enlarged from Ross's annotations, so it is
+> replaced by **Cambridge 1642** (and Ames by **1629**), both now in `tools/fetch-loci.sh`, with page offsets set.
+
 1. **Structural map** (Milton 50 × Wolleb 50 × Ames 62) from chapter titles and opening definitions, as a data file (e.g. `index/loci-map.tsv`: ddc chapter, Wolleb book.chapter, Ames book.chapter, confidence, note). About one session, and cheap enough for Sonnet if the TCP heads are extracted mechanically first. **Run this first: it firms up the cost of step 2.**
 2. **Per-chapter panel line**: Milton follows / extends / breaks, one line each, reading the Wolleb and Ames chapter beside our transcribed chapter and its headnote. This is judgment, so **Opus**. It replaces `*Loci: pending M4.*` in the chunk headnotes, or gets its own section; decide the format before writing 50 of them.
 3. **Latin page-image checks**, only where a verbal dependence is asserted (§6.2: keep these rare). This first needs the leaf offsets for the two Latin scans calibrated (STRUCTURE.md method).

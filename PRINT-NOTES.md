@@ -118,7 +118,8 @@ Two I would reject as the book's own errors: *domum Dei* (p. 152, where its own 
 
 | Home | Note | State |
 |---|---|---|
-| I.xxii ¶16, La 273 | On imputed righteousness Milton takes over Wolleb I.30 nearly word for word, then turns mild criticism into scorn: *absurdissimum*. **The best single example of the method.** | Confirmed in the 1650 English. Check the Latin on a page image. pp. 128–9 |
+| I.xxii ¶16, La 273 | On imputed righteousness Milton takes over Wolleb I.30 nearly word for word, then turns mild criticism into scorn: *absurdissimum*. **The best single example of the method.** | Confirmed in the 1642 Latin, pp. 174–5, page images. Book: pp. 128–9 |
+| I.xxii throughout; II.i ¶¶3, 6 | The definition of justification spliced from Wolleb and Ames; the Father for the Trinity; Wolleb's own canons as the target; good works "as the Law prescribes" struck out. | **Ours**, page images checked 2026-12-30: `loci/ddc-1-22.md`. Check against Kelley and Oxford VIII. |
 | I.vi-b ¶¶2–11 | The texts for the Spirit's deity follow Wolleb I.2: Acts v; 1 Cor. ii. 10; the works; Matt. xxviii. 19; 2 Cor. xiii. 13; Rev. i. 4. | Confirmed in the 1650 English. The book stops at Matthew (p. 107); the match runs further. Milton adds the "temple" texts and moves omnipresence. |
 | I.x-b ¶2, La 163 | Milton refuses the words "one man and one woman", "as most define it". That is Wolleb's wording. | **Ours, not the book's**: Wolleb, on marriage, "of one Male and one Female; hence Bigamie and Polygamie are condemned". |
 | I.xvi-a ¶17, La 225 | Christ's human nature is in one place, not everywhere. The book names Bucanus as company. | p. 104 |
@@ -227,7 +228,7 @@ who advised against printing, was the Remonstrant Limborch (p. 7).
 
 ## 5. Order of work (reset by Wilson, 2026-12-29)
 
-1. ✅ **The Epistle.** Transcribed 2026-12-29 as `chunks/ddc-0-00.md`, both layers plate-verified. Not yet deployed.
+1. ✅ **The Epistle.** Transcribed 2026-12-29 as `chunks/ddc-0-00.md`, both layers plate-verified. Pushed 2026-12-30; not yet deployed.
 2. **Wolleb and Ames, read through against Milton, before we write any notes of our own** (PLAN §13), with the *Logic*
    as third source. Compare phrase by phrase, not only topic by topic (B6).
 3. Both Corrigenda leaves, read from the plates and logged.

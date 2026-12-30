@@ -27,9 +27,12 @@ fetch () {  # fetch <local-name> <archive-identifier>
 
 echo "Wolleb, Compendium Theologiae Christianae"
 fetch wolleb-la-1657 bim_early-english-books-1641-1700_compendium-theologi-chr_wolleb-johann_1657
+fetch wolleb-la-1642 bim_early-english-books-1641-1700_compendium-theologi-_wolleb-john_1642   # BEFORE Ross: use this one. The 1657 has Ross's annotations worked in.
 fetch wolleb-en-1660 abridgmentofchri00woll        # Ross's English; §6.2 names the 1650, this is a later printing
 echo "Ames, Medulla Theologica / The Marrow of Sacred Divinity"
 fetch ames-la-1656   guilielamesiimed00ames
+fetch ames-la-1629   bim_early-english-books-1475-1640_medulla-s-s-theologi-_ames-william_1629
+fetch ames-la-1630   bim_early-english-books-1475-1640_medulla-s-s-theologia_ames-william_1630
 fetch ames-en-1639   marrowsacdi00ames             # §6.2 names the 1642; the 1639 is the same translation
 echo "EEBO-TCP keyed texts (PRIMARY for English, PLAN §13) -> raw/loci/tcp/"
 mkdir -p tcp
