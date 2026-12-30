@@ -250,6 +250,11 @@ who advised against printing, was the Remonstrant Limborch (p. 7).
    - Sumner's notes stay complete on the site, which remains the 1825 record. A print note may point there.
    - Modern scholarship is cited by author and page, never quoted at length.
    - §3.2's page estimates assumed his notes in full. Re-estimate once a sample chapter is annotated.
+4. **OPEN: the voices, and the translation** (raised by Wilson, 2026-12-30). The book is a workbook in the form of a disputation, and Sumner
+   gives every speaker one voice: the opponent's *inquis* ("you say") becomes "it will be objected", and passages from Wolleb and Ames read like
+   Milton. Sample: `samples/i-22-voices.html` (I.xxii: Latin marked by voice, new translation, Sumner; built by `samples/build.py`). To decide:
+   a new translation for print, or Sumner with marks; which voices to mark; *justitia* as "justice" or "righteousness".
+   **Our site adds to the problem:** it sets the whole Latin column in italics, so Scripture is not told apart from Milton.
 3. **The *Logic* joins Wolleb and Ames** as a named source in the loci panels. Ruled by Wilson, 2026-12-29.
 
 ---
