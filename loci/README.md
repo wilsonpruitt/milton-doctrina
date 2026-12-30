@@ -30,3 +30,22 @@ marriage, "as all admit"); I.xxv ¶17 (W 183); I.xxviii b ¶¶12, 17 (W 125, 133
 II.ix throughout (W 262–4); II.xiv ¶15, usury (W 275); II.xvii ¶24, war (W 260).
 
 **Not yet done anywhere:** Kelley (Yale VI) and Oxford VIII, before any of this is printed as a discovery. Milton's *Logic* (1672).
+
+## Other partners in the argument (pulled 2026-12-30)
+
+In `raw/loci/partners/`, scan text only and rough: **they read the long s as f**, so search with s and f treated alike. Check a page image before quoting.
+
+| Text | Why | Checked against Milton |
+|---|---|---|
+| **Placæus**, *Disputationes de testimoniis … e Veteri Testamento*, Saumur 1651 | Named at I.v h ¶¶2, 4. The Old Testament proofs of the Son's deity, against Socinus | **Yes.** His argument from Mal. iii. 1 and John the Baptist, as Milton reports it |
+| **Polanus**, *Syntagma*, 1655 printing | Quoted at I.xxvii b ¶¶15–16. The big system; first place to look for what is "in neither book" | **Yes.** *Non esse sub lege … non est non teneri obedientia legis*, word for word |
+| **Milton**, *Artis Logicæ*, 1672 | Third loci source (ruled) | Opened, not yet searched |
+| **Selden**, *Uxor Ebraica*, 1646 | Named at I.x c ¶7, on Deut. xxiv | Yes: the discussion is at p. 460 |
+| **Beza**, New Testament with notes, Cambridge 1642 (and 1588) | Named 9 times | Text there; notes not yet searched |
+| **Cameron**, *Opera*, 1658 | Named at I.xxvii b ¶13, on the whole Law abolished | Its index has the topic; passage not found yet |
+| **Zanchius**, *Opera* I, 1619 | Named 4 times; long quotation at I.xiv ¶18 | Right volume, it seems; quotation **not found yet** |
+| **Acts of the Synod of Dort**, 1620 | For the list of complaints at I.iv c ¶2 | **Not found yet** |
+
+Already to hand: the Junius–Tremellius Bible (`tools/fetch-jt.sh`), whose notes he argues with at I.x; the Latin Fathers, in `~/patrologia/sources/pl`.
+**Not pulled, because he does not name them:** the Racovian Catechism, Crell, Episcopius, Curcellæus. He says in the Epistle that he had read no
+heretics; they matter for comparison, not as partners. Bucanus is named by the 2007 book only.

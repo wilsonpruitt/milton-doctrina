@@ -48,4 +48,16 @@ for pair in "w1642 bim_early-english-books-1641-1700_compendium-theologi-_wolleb
   [ -s "xml/$n.xml" ] && { echo "  have  xml/$n.xml"; continue; }
   curl -sL --max-time 300 -o "xml/$n.xml" "https://archive.org/download/$id/${id}_djvu.xml" && echo "  got   xml/$n.xml"
 done
+echo "Authors Milton names or argues with (loci/README.md) -> raw/loci/partners/"
+mkdir -p partners && cd partners
+fetch milton-logic-1672  bub_gb_cSvab-1kMDUC
+fetch placaeus-1651      bub_gb_r21H-DFmpHQC
+fetch polanus-1655       bim_early-english-books-1641-1700_polanus-armandus-_1655_ia40330110-47
+fetch zanchius-1-1619    bub_gb_yz4ZdIFUo60C
+fetch selden-uxor-1646   bim_early-english-books-1641-1700_uxor-ebraica-_selden-john_1646
+fetch beza-nt-1642       bim_early-english-books-1641-1700_jesu-christi-domini-nost_beze-theodore-de_1642
+fetch beza-nt-1588       testamentvmnovvm00bzet
+fetch cameron-1658       ioannisca00came
+fetch dort-1620          bub_gb_NVMmuCcrZ5kC
+cd ..
 echo "done — raw/loci/"
