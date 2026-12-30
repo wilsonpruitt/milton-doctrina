@@ -28,7 +28,7 @@ The best cases for the voices edition. In each the opponent's words can be print
 
 | Milton | He says | It is |
 |---|---|---|
-| I.xiv ¶23 | *aiunt* | Wolleb 74–5 |
+| I.xiv ¶23 | *quod aiunt* | Wolleb 74–5 |
 | I.xvi | | Wolleb 97, point by point |
 | I.xxv ¶23 | *inquiunt* | Wolleb 185, his list of texts |
 | **I.xxvii b ¶¶3–16** | *Respondeo; instat Polanus* | **Polanus VI.10, pp. 633–4** (named for two sentences only) |
@@ -42,7 +42,7 @@ The best cases for the voices edition. In each the opponent's words can be print
 
 And where he agrees: **II.xiv ¶15**, on interest, *plerique statuunt … et merito sane*: seven rules of Wolleb 272–3.
 
-**He names Ames once, and Wolleb never.** For a note, not a charge: the names he gives are those of authors he had met by reading further.
+**In the fifty chapters he names Ames once, and Wolleb never.** For a note, not a charge: the names he gives are those of authors he had met by reading further.
 
 ## 4. What is his own
 
