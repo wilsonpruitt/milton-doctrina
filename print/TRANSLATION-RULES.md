@@ -100,6 +100,8 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | munus · communicatio idiomatum · θεάνθρωπος | function · communication of idioms · Greek kept, [God-man] once | added from I.xiv–xvi |
 | causæ proximæ · integer · tolerantia · carnalis | proximate causes · whole · endurance · fleshly | added from II.i–iii |
 | scandalum · offendiculum · æmulatio | offence · stumbling block · emulation | |
+| pactum · pædagogus · dispensator · exhibitus | covenant · tutor · dispenser · set forth | added from I.xxvii–xxviii |
+| coalitio · stipulatio · sponsio | growing together · engagement · pledge | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 

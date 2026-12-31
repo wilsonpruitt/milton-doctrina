@@ -40,3 +40,5 @@
 - II.i ¶16 *ne Zacchæus*, read as *nec*: check the plate.
 - Correct in `chunks/ddc-2-03.md` Notes: "2 Reg. vi. 35" and "Deut. v. 38" are Junius–Tremellius numbers, not misprints. "Isa. xxxi. 2" should be 3:2 there.
 - Correct in `loci/`: ddc-2-01 ¶15 (Wolleb p. 205, celibacy *expedient*); ddc-2-03 ¶10 (Wolleb p. 212 makes trust an effect of *faith*, Milton of *love*).
+- Correct in `loci/ddc-1-27.md` (and FINDINGS if it says so): "of the law" in the definition of Christian liberty is NOT Milton's addition; Ames I.28 thesis 25, p. 148, has *liberantur à legis, peccati … servitute*. *Damnates* (Heb. 2:15) stands in Ames too, so probably no misprint.
+- I.xxviii b ¶9 *donatim* twice, read as *domatim*: check the plate.
