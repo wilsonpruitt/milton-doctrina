@@ -261,6 +261,13 @@ who advised against printing, was the Remonstrant Limborch (p. 7).
    Wilson, 2026-12-30: the site has little traffic and need not be kept as it is.
 3. **The *Logic* joins Wolleb and Ames** as a named source in the loci panels. Ruled by Wilson, 2026-12-29.
 
+### 6.5 Marking the voices (RULED by Wilson, 2026-12-31)
+
+- Mark **phrases only**, never a single word. Each mark opens a numbered note under the paragraph, and the note gives the source's **whole sentence**, Latin and English, with the shared words marked.
+- **Do not set arguments out in steps.** The purpose is to show the voices, not to lay out each argument.
+- A **preface** explains that Latin word order is free, so what we trace is the dogmaticians' particular language, not exact phrases. Draft: `samples/preface-voices.md`.
+- Samples: `samples/i-22-voices.html`, `samples/ii-17-voices.html`, both built by `samples/build.py`.
+
 ---
 
 # Part B. Hale, *Milton's Scriptural Theology* (Arc Humanities, 2019)
