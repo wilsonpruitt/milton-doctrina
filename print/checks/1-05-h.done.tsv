@@ -1,0 +1,5 @@
+paragraph	grade	old	new	Latin	reason
+1	B	*then Hagar called on the name of Jehovah, who was speaking to her.*	*then Hagar called the name of Jehovah, who was speaking to her.*	vocavit Hagar nomen Jehovæ alloquentis ipsam	vocavit, not invocavit: she gives him the name, and that is Milton's proof
+2	B	*before the angel. but Jehovah said, may Jehovah rebuke you.*	*before the angel. but Jehovah said, Jehovah rebukes you.*	increpat Jehova te	the Latin prints an indicative; the wish comes from the English Bible
+2	?	Here, you will say, he foretells the human nature of Christ.		Humanam hic, inquies, Christi naturam prædicit	The opponent speaks (inquies) and is unmarked. Mark {O:Here, you will say, he foretells the human nature of Christ}, with a row in la.tsv: 2, O, Humanam hic, inquies, Christi naturam prædicit?
+4	C	No: that these are the words of the Father sending that angel, Christ himself interprets, Matt. 11:10.	No: Christ himself interprets these as the words of the Father sending that angel, Matt. 11:10.	immo hæc verba esse Patris angelum illum mittentis, interpretatur ipse Christus	"interprets that" is not English
