@@ -52,3 +52,7 @@
 - Add to `loci/ddc-2-13.md`: ¶26 (Wolleb pp. 277–8, candour), ¶30 (p. 279, rash promise), ¶39 (p. 280, *affabilis*).
 - HARMONISE after the second readings: *defectio* in Old Testament quotations = "transgression" (all of II, I.xix, I.xxii, I.xxxi, I.xi ¶25, I.v h ¶2, I.viii ¶25); drop the notes on it in II.xi–xiii.
 - II.iii ¶22 Ps. 10:5 *Altissime*: vocative as printed; perhaps the adverb. Check in Junius–Tremellius.
+
+## Settled 2026-12-31
+- Read on the 1825 page: *exilium* (La 32), *quin comedemus* (143), *sicubi suscitatus* (231), *ne Zacchæus* (392), *donatim* twice (327, 328) are all printed so. *eras* (490) was our slip for *cras*: corrected.
+- The `loci/` corrections above are made, or listed in `loci/FINDINGS.md` §6a.

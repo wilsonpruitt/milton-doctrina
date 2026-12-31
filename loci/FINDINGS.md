@@ -60,6 +60,18 @@ Christ's reign on earth, and hell outside the world (I.xxxiii). The first half o
 - I.xiii ¶18: "cap. xxvii" should be I.xxxiii.
 - II.ii ¶27: "Luc. ix. 66" should be ix. 62.
 
+## 6a. Found while translating (2026-12-31)
+
+Seen on the page images by the translators, and marked in `print/en/`:
+
+- **II.xvii ¶10**, "religion is to be protected, not forced", is made from two of Wolleb's rules (II.4, viii–ix, p. 217). Milton drops "by arms".
+- **I.v c ¶5**: Wolleb grants that the Trinity was "more obscure" under the Old Testament, but not "plainly unknown" (I.2, canon iii, p. 15). Milton: *tam obscurum … ignotas plane … quis credat?*
+- **I.vi b**: the four numbered headings (names, properties, works, divine honours) are Wolleb's (I.2, canon v, pp. 16–18). The file had only Ames.
+- **I.xxvii c ¶2**: "of the law" in the definition of Christian liberty is Ames's (I.28.25, p. 148), not an addition of Milton's, as the file had said.
+- **II.xiii** ¶26 (candour, W 277–8), ¶30 (the rash promise, W 279), ¶39 (*affabilis*, W 280).
+- **I.xxx** ¶10 (A I.34.21, p. 182), ¶22 (W 5); **I.xxix** ¶23 (W 143); **I.xx** ¶4 (A I.3.1, p. 5: three texts in the same order); **I.xiv** ¶26 (A I.18.22, p. 87).
+- **I.v** h ¶1, i ¶3, j ¶¶1–3: more of Wolleb I.2 and Ames I.5.
+
 ## 7. Limits
 
 - **P** marks rest on page images; **O** on scan text; **E** on the 1650 and 1642 English only, and those Latin words must be looked at before they are printed.
