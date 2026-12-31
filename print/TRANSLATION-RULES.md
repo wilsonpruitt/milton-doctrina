@@ -84,7 +84,7 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | per accidens · per se | by accident · in itself | |
 | a sæculo · in sæculum · ævum | from of old · for ever · aeon | |
 | benignitas · vis | kindness · force | |
-| malum culpæ · malum pœnæ · malitia | evil of guilt · evil of punishment · wickedness | added from I.viii–x |
+| malum culpæ · malum pœnæ · malitia | evil of fault · evil of punishment · wickedness | added from I.viii–x |
 | tentatio | temptation (also of trial by God) | |
 | dimittere · repudiare · torus · individua · solatium | send away · put away · bed · undivided · comfort | marriage |
 | æquitas | equity | |
@@ -98,6 +98,8 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | ditio · securitas (sign of the end) · exlex | jurisdiction · unconcern · lawless one | added from I.xxxi–xxxiii |
 | illustris adventus · pœna damni, sensus | bright coming · punishment of loss, of sense | |
 | munus · communicatio idiomatum · θεάνθρωπος | function · communication of idioms · Greek kept, [God-man] once | added from I.xiv–xvi |
+| causæ proximæ · integer · tolerantia · carnalis | proximate causes · whole · endurance · fleshly | added from II.i–iii |
+| scandalum · offendiculum · æmulatio | offence · stumbling block · emulation | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 

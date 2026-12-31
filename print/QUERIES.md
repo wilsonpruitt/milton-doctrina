@@ -37,3 +37,6 @@
 - I.xvi b ¶13 *sicubi suscitatus*, read as *sicut* (our conjecture): check the plate and manuscript.
 - Add to `loci/`: I.xiv ¶26 (Ames I.18 thesis 22, p. 87).
 - I.xvi b ¶2 *justum pretium solvendo*: compare Ames I.18 theses 6–7, p. 84 (*per justi pretii solutionem*), seen on the page. Common phrase; left unmarked unless more turns up.
+- II.i ¶16 *ne Zacchæus*, read as *nec*: check the plate.
+- Correct in `chunks/ddc-2-03.md` Notes: "2 Reg. vi. 35" and "Deut. v. 38" are Junius–Tremellius numbers, not misprints. "Isa. xxxi. 2" should be 3:2 there.
+- Correct in `loci/`: ddc-2-01 ¶15 (Wolleb p. 205, celibacy *expedient*); ddc-2-03 ¶10 (Wolleb p. 212 makes trust an effect of *faith*, Milton of *love*).
