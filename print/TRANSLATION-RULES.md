@@ -91,7 +91,7 @@ New hard words: choose, keep to the choice through the chapter, and list it at t
 
 Two source books: **W** = Wolleb, *Compendium* (Cambridge 1642); **A** = Ames, *Medulla* (London 1629). **O** = any other party whose view Milton reports.
 
-- `{W3:phrase}` marks Wolleb's language and opens note 3. **Phrases only, never one word.** `{O:some people hold that…}` may stand without a note: mark the words that report the other side's view, not Milton's answer.
+- `{W3:phrase}` marks Wolleb's language and opens note 3. **Phrases only, never one word.** `{O:some people hold that…}` may stand without a note: mark the words that report the other side's view, not Milton's answer. An objection that carries its own *inquis*, "you say", needs no mark.
 - The evidence is in `loci/ddc-B-CC.md`. Mark only what it marks **TAKES**, **ADAPTS**, **TURNS**, **ANSWERS** or **BREAKS** *with shared words*, where Milton's Latin and the source really use the same language. Word order does not matter; vocabulary does. A shared Bible verse, or a shared idea in other words, is not marked. Few and sure is better than many. A chapter may have none.
 - `print/en/<slug>.la.tsv`: the same marks for the Latin column: `4<tab>W3<tab>exact words from the Latin`. At least two words each, each string occurring once in its paragraph.
 - `print/en/<slug>.sources.tsv`: `note<tab>W or A<tab>citation<tab>Latin sentence<tab>English sentence`. The source's **whole sentence** (… for a long tail), shared words in `[[ ]]` in both languages; single words may be marked here. Citation: `Wolleb I.30, canon x, p. 173`; `Ames, Medulla I.27, thesis 6, p. 138`.
