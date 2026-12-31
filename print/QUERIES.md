@@ -36,3 +36,4 @@
 - I.xxxi ¶12 2 Cor. "xi. 8" quotes our 11:9: check in Junius–Tremellius/Beza.
 - I.xvi b ¶13 *sicubi suscitatus*, read as *sicut* (our conjecture): check the plate and manuscript.
 - Add to `loci/`: I.xiv ¶26 (Ames I.18 thesis 22, p. 87).
+- I.xvi b ¶2 *justum pretium solvendo*: compare Ames I.18 theses 6–7, p. 84 (*per justi pretii solutionem*), seen on the page. Common phrase; left unmarked unless more turns up.
