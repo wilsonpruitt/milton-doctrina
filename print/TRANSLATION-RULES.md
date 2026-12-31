@@ -84,6 +84,10 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | per accidens · per se | by accident · in itself | |
 | a sæculo · in sæculum · ævum | from of old · for ever · aeon | |
 | benignitas · vis | kindness · force | |
+| malum culpæ · malum pœnæ · malitia | evil of guilt · evil of punishment · wickedness | added from I.viii–x |
+| tentatio | temptation (also of trial by God) | |
+| dimittere · repudiare · torus · individua · solatium | send away · put away · bed · undivided · comfort | marriage |
+| æquitas | equity | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 

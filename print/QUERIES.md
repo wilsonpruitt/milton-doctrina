@@ -24,3 +24,6 @@
 - I.v j ¶4 "Isa. 63:5", the vision of Isaiah 6: kept and noted.
 - I.v f ¶7: Hebrew for Ashtaroth as printed; for the Hebrew specialist.
 - Marks accepted beyond the loci list: I.v h ¶1 (Wolleb), i ¶3 (Ames thesis 6; Wolleb p. 15), j ¶¶1–3 (Wolleb's honours). Add to `loci/ddc-1-05.md`.
+- I.viii ¶9 *sed et* read as *sedet* (Ames); ¶19 *potiuntur* as *patiuntur*, *justificaturus* as *suscitaturus*; ¶25 *a Deo* as *adeo* (our conjecture): manuscript checks, all noted.
+- I.x b ¶10: Hebrew vowel points, for the Hebrew specialist.
+- `loci/`: the horse passage is Wolleb I.6 canon xi, not xii (p. 37); II.11 canon vi reads *amor conjugalis* (worn).
