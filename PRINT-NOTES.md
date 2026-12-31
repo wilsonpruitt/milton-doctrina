@@ -140,6 +140,8 @@ I.vii and II.vii. These would be new:
 | I.xvi-a ¶17 | II.9 | the faulty syllogism on "the right hand of God" | p. 104 |
 | II.i ¶6 | I.7 | faith is the *form* of good works; the definition is repeated verbatim | pp. 111–12 |
 
+**All six checked on the 1672 pages, 2026-12-31 (`loci/logic.md`).** Four stand; the Son as instrument stands in part, and belongs to I.vii ¶5; "the dead are not" is only a grammar example. The claim that the *Logic* lies behind "most" of his heterodox positions is more than the pages show. The best twenty finds are now notes in `print/en/`.
+
 The *Logic* is in the public domain. Quote it from the 1672 text, not from this book. Its date is
 unknown, so a note may say the two agree but not that one caused the other (p. 160).
 

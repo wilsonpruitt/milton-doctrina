@@ -28,9 +28,9 @@ A shared Bible verse proves nothing alone. Claim a borrowing only on shared word
 5. Write `loci/ddc-B-CC.md`: one line, the table, what is silent, the panel line. Commit.
 
 **Done: all 50 chapters** (2026-12-30). **What it adds up to: [`FINDINGS.md`](FINDINGS.md).** In Book II long paragraphs of Ames were read in shortened form, as each file says.
-**Next:** Milton's *Logic*; Kelley and Oxford VIII; then the panel lines go into the chunk headnotes in place of `Loci: pending M4`.
+**Next:** Kelley and Oxford VIII; then the panel lines go into the chunk headnotes in place of `Loci: pending M4`.
 
-**Not yet done anywhere:** Kelley (Yale VI) and Oxford VIII, before any of this is printed as a discovery. Milton's *Logic* (1672).
+**Not yet done anywhere:** Kelley (Yale VI) and Oxford VIII, before any of this is printed as a discovery.
 
 ## Other partners in the argument (pulled 2026-12-30)
 
@@ -40,7 +40,7 @@ In `raw/loci/partners/`, scan text only and rough: **they read the long s as f**
 |---|---|---|
 | **Placæus**, *Disputationes de testimoniis … e Veteri Testamento*, Saumur 1651 | Named at I.v h ¶¶2, 4. The Old Testament proofs of the Son's deity, against Socinus | **Yes.** His argument from Mal. iii. 1 and John the Baptist, as Milton reports it |
 | **Polanus**, *Syntagma*, 1655 printing | Quoted at I.xxvii b ¶¶15–16. The big system; first place to look for what is "in neither book" | **Yes.** VI.10, pp. 633–4 (leaves n690–691): not one sentence but the whole case, eleven "Antinomian" arguments and his answers |
-| **Milton**, *Artis Logicæ*, 1672 | Third loci source (ruled) | Opened, not yet searched |
+| **Milton**, *Artis Logicæ*, 1672 | Third loci source (ruled) | **Read whole, 2026-12-31: `logic.md`** |
 | **Selden**, *Uxor Ebraica*, 1646 | Named at I.x c ¶7, on Deut. xxiv | Yes: the discussion is at p. 460 |
 | **Beza**, New Testament with notes, Cambridge 1642 (and 1588) | Named 9 times, once for the book below | **Yes** at 2 Cor. v (I.xiii ¶17); he says half of what Milton cites him for. The other notes not yet searched |
 | **Beza**, *Tractatio de Polygamia* (1587 printing, and a second copy) | "*At, inquit Beza*", I.x b ¶12. Written against **Ochino**, whose arguments it quotes | **Yes**, 2 Sam. xii. 8 and incest |

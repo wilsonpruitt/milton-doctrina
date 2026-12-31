@@ -76,5 +76,5 @@ Seen on the page images by the translators, and marked in `print/en/`:
 
 - **P** marks rest on page images; **O** on scan text; **E** on the 1650 and 1642 English only, and those Latin words must be looked at before they are printed.
 - In Book II, long paragraphs of Ames were read in shortened form; each file says so. Wolleb was read whole.
-- Milton's *Logic* (1672), the third source, has not been searched.
+- Milton's *Logic* (1672), the third source, was read whole on 2026-12-31: `loci/logic.md`, 45 places. The link is in rules and arguments, seldom in wording. It has not been compared with Ramus, Downame or Keckermann.
 - A shared verse proves nothing alone, and some shared matter was common to every Reformed handbook. The strongest claims rest on shared wording or on three or more proofs in one order.
