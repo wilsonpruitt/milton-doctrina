@@ -48,3 +48,5 @@
 - `tools/loci-page.sh`: the second page 258 of Wolleb is archive leaf n265.
 - HARMONISE: Rom. 6:17 *auscultare* (I.i "obey", I.xvii ¶22 "listened"): "obey". Phil. 3:15 *perfecti*: "perfect" (I.xxx has "grown").
 - Add to `loci/`: I.xx ¶4, Ames I.3 thesis 1 (p. 5), three texts in the same order.
+- II.xii ¶12 Esth. 9:13 *eras*: surely *cras*; correct `chunks/ddc-2-12.md` against the plate.
+- Add to `loci/ddc-2-13.md`: ¶26 (Wolleb pp. 277–8, candour), ¶30 (p. 279, rash promise), ¶39 (p. 280, *affabilis*).
