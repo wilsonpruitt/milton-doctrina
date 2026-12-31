@@ -37,7 +37,7 @@ def run(slug):
         if plain.count('*')%2: bad.append(f'¶{n} odd number of *')
         a,b=L.count('*')//2,plain.count('*')//2
         if a!=b: warn.append(f'¶{n} italics: Latin {a}, English {b}')
-        ra,rb=len(re.findall(r'\d+|\b[ivxlc]+\.',re.sub(r'\b(et|ex|a|ad|cum|in|de|est|usque|supra|item|quam|sic|nam|deinde|inde|hinc|unde|quoque|autem|itemque|iterum|iisque|is) v\. ',' ',L))),len(re.findall(r'\d+',plain))
+        ra,rb=len(re.findall(r'\d+|\b[ivxlc]+\.',re.sub(r'&c\.|\b(et|ex|a|ad|cum|in|de|est|usque|supra|item|quam|sic|nam|deinde|inde|hinc|unde|quoque|autem|itemque|iterum|iisque|is) v\. ',' ',L))),len(re.findall(r'\d+',plain))
         if abs(ra-rb)>max(1,ra*.06): warn.append(f'¶{n} numbers: Latin about {ra}, English {rb}')
         x,y=L.count('—'),plain.count('—')
         if x!=y: warn.append(f'¶{n} dashes: Latin {x}, English {y}')

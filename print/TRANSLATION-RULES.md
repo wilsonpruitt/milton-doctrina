@@ -23,6 +23,7 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 - References in modern form: `Rom. 3:24`, `1 Cor. 6:9, 10, 11`, `and 5:16`, `and v. 19`, `&c.` Keep **every** reference, in order, with the number the Latin prints. English book names: Gen. Exod. Lev. Num. Deut. Josh. Judg. Ruth 1 Sam. 2 Sam. 1 Kings 2 Kings 1 Chron. 2 Chron. Ezra Neh. Esth. Job Ps. Prov. Eccles. Song Isa. Jer. Lam. Ezek. Dan. Hos. Joel Amos Obad. Jonah Mic. Nah. Hab. Zeph. Hag. Zech. Mal. Matt. Mark Luke John Acts Rom. 1 Cor. 2 Cor. Gal. Eph. Phil. Col. 1 Thess. 2 Thess. 1 Tim. 2 Tim. Tit. Philem. Heb. James 1 Pet. 2 Pet. 1 John 2 John 3 John Jude Rev. Apocrypha: Wisd. Ecclus. Bar. 1 Macc. 2 Macc. Tob.
   Psalm and other verse numbers follow Milton's Bible (Junius–Tremellius) and may differ by one from ours; leave them.
   **A misprinted reference** is corrected only if the chunk's `## Notes` or `loci/` file has already established it, and always with a note: `The 1825 Latin prints "xiii. 3".`
+- **Latin that seems wrong**, with no established correction: translate what is printed, and say so in a note.
 - Greek and Hebrew stay in their script. If Milton does not explain the word, add its sense in square brackets.
 - Straight quotation marks. Titles of books in italics.
 
@@ -37,7 +38,11 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | gignere, genitus · generatio | beget, begotten · generation | |
 | proprius | own, his own; "in the proper sense" of words | |
 | virtus | virtue; "power" when it is God's | |
-| numen | the divine power, the deity | |
+| numen | the divine power | |
+| deitas · divinitas | Godhead · divinity | added 2026-12-31 |
+| ens | being | |
+| a quo · ex quo · per quem | from whom · out of whom · through whom | |
+| verbum · sermo (John 1) | Word · Speech | |
 | efficientia (interna, externa) | efficiency (internal, external) | |
 | causa efficiens, materialis, formalis, finalis, instrumentalis | efficient, material, formal, final, instrumental cause | terms of the schools, kept |
 | decretum · prædestinatio · electio · reprobatio | decree · predestination · election · reprobation | |
@@ -64,6 +69,13 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | res mediæ, indifferentes | things indifferent | |
 | vulgo, communis sententia | commonly, the common opinion | |
 | locus | passage, place (of Scripture); head (of doctrine) | |
+| præstitutum · propositum | fixed plan · purpose | added from I.iv |
+| prænotio · præscientia | foreknowledge · prescience | |
+| defectio · injustitia · contumacia · improbus | falling away · unrighteousness or injustice (as *justitia*) · stubbornness · wicked | |
+| voluntas signi · beneplaciti | will of the sign · of good pleasure | |
+| concupiscentia · cupiditas · reatus | concupiscence · desire · guilt | added from I.xi–xiii |
+| privatio · compositum · animalis | privation · compound · natural (of the soul) | |
+| adventus (Christi) · sepulchrum | coming · grave | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 
