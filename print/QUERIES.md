@@ -66,3 +66,6 @@
 - II.iv c ¶26: Wolleb and Milton both cite "Num. 6" for Num. 30.
 - Add to `loci/`: II.iv a ¶3 (W 224), ¶7 (W 217), ¶9 (A II.9.56, p. 307); II.v ¶2 (A II.10.11, p. 315), ¶16 (W 238), ¶19 (A 325–6).
 - II.v ¶3 *per Deum firmi* (Isa. 65:16), rendered "the steadfast God": check. II.v ¶32 *æmulatio* "jealousy": exception for 1 Cor. 10:22.
+
+## 2026-12-31, later
+- Verse numbers: all settled in `print/BIBLE-CHECKS.md` and applied. Still to do: add its section D (ten chapter openings) to `tools/jt-divisions.json`, then rebuild the citation index for the site.
