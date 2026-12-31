@@ -1,0 +1,8 @@
+4	?			ET JUSTI … REPUTANTUR	English has a third A3 mark (ARE RECKONED JUST) with no row in la.tsv, because the Latin words are separated. Leave the English mark, or drop it?
+12	?			ex fide	Milton sums up "fide et per fidem et ex fide", given as "by faith, and through faith, and from faith"; but in the texts just quoted ex fide is "by faith" (Hab. 2:4, Rom. 3:30, 9:32, Gal. 3:8, 11), so the reader finds hardly any "from faith" to match. Change the texts, or add a note?
+12	B	*by faith Abel offered God	*through faith Abel offered God	Abel per fidem	per fidem is "through faith" everywhere else, and Milton counts the phrases just below
+12	B	Because they sought it not by faith, but as if	Because not by faith, but as if	quia non ex fide, sed velut ex operibus legis	"they sought it" is not in the Latin
+12	B	or in some other way, Scripture does not say.	or as something else, Scripture does not say.	an quid aliud	quid aliud = some other thing than an instrument; he goes on to call it a cause
+19	B	from insolent sins, let them	from acts of stubbornness, let them	a contumaciis	contumacia is "stubbornness" in the table
+19	B	guiltless of great rebellion.*	guiltless of a great falling away.*	insonsque defectione magna	defectio is "falling away" in the table
+19	B	he walked always as God would have him,*	he walked always according to God,*	secundum Deum indesinenter ambulabat	paraphrase; the Latin has only "according to God"

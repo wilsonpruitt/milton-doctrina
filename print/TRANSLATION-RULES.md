@@ -42,7 +42,7 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | deitas · divinitas | Godhead · divinity | added 2026-12-31 |
 | ens | being | |
 | a quo · ex quo · per quem | from whom · out of whom · through whom | |
-| verbum · sermo (John 1) | Word · Speech | |
+| verbum · sermo (John 1) | Word · Speech when Milton sets them side by side; *Sermo* alone is "Word", with the note in I.v b | |
 | efficientia (interna, externa) | efficiency (internal, external) | |
 | causa efficiens, materialis, formalis, finalis, instrumentalis | efficient, material, formal, final, instrumental cause | terms of the schools, kept |
 | decretum · prædestinatio · electio · reprobatio | decree · predestination · election · reprobation | |
@@ -74,8 +74,16 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | defectio · injustitia · contumacia · improbus | falling away · unrighteousness or injustice (as *justitia*) · stubbornness · wicked | |
 | voluntas signi · beneplaciti | will of the sign · of good pleasure | |
 | concupiscentia · cupiditas · reatus | concupiscence · desire · guilt | added from I.xi–xiii |
-| privatio · compositum · animalis | privation · compound · natural (of the soul) | |
+| privatio · compositum · animalis | privation · compound · natural (*homo animalis*, *vita animalis*, *corpus animale*): the word comes from *anima*, soul; note it | |
 | adventus (Christi) · sepulchrum | coming · grave | |
+| a (quo) · ex · per | from · out of · through | I.vii turns on it |
+| virtus · potentia (paired) · potentia materiæ | power · might · potency of matter | |
+| arrhabo · pignus · missio | deposit · pledge · sending | |
+| trias | Trinity, noted | |
+| arbitrium · libere agentes | choice · free agents | added from I.i–iii |
+| per accidens · per se | by accident · in itself | |
+| a sæculo · in sæculum · ævum | from of old · for ever · aeon | |
+| benignitas · vis | kindness · force | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 
