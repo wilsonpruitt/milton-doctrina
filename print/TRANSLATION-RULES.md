@@ -106,6 +106,10 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | usura · fœnus · servus | usury · interest · servant, noted | added from II.xiv–xvii |
 | renovatio · vocatio · agnitio · fiducia · persuasio | renewal · calling · acknowledgement · trust · persuasion | added from I.xvii–xxi |
 | mortificatio, vivificatio · castigatio · alteratio | putting to death, making alive · chastisement · alteration | |
+| defectio in Old Testament quotations | transgression | Milton's Bible uses it for the Hebrew word. In his own prose and the New Testament, "falling away" |
+| honestas · existimatio · fortunæ | honour · good name · property | added from II.xi–xiii |
+| mansuetudo · placabilitas · ultio · candor · veracitas · taciturnitas | meekness · placability · vengeance · candour · truthfulness · reticence | |
+| mendacium · dolus · correptio · increpatio | lie · deceit · correction · rebuke | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 

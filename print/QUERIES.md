@@ -50,3 +50,4 @@
 - Add to `loci/`: I.xx ¶4, Ames I.3 thesis 1 (p. 5), three texts in the same order.
 - II.xii ¶12 Esth. 9:13 *eras*: surely *cras*; correct `chunks/ddc-2-12.md` against the plate.
 - Add to `loci/ddc-2-13.md`: ¶26 (Wolleb pp. 277–8, candour), ¶30 (p. 279, rash promise), ¶39 (p. 280, *affabilis*).
+- HARMONISE after the second readings: *defectio* in Old Testament quotations = "transgression" (all of II, I.xix, I.xxii, I.xxxi, I.xi ¶25, I.v h ¶2, I.viii ¶25); drop the notes on it in II.xi–xiii.
