@@ -16,3 +16,9 @@ def insert(slug,n,text):
 def sub(slug,suf,old,new):
     p=D+slug+suf; t=open(p).read(); assert t.count(old)==1,(t.count(old),old); open(p,'w').write(t.replace(old,new))
 def add(slug,suf,*row): open(D+slug+suf,'a').write('\t'.join(row)+'\n')
+def note_at(slug,para,after,text):
+    """Add a note right after the words `after` in ¶para, numbered by its place in the text."""
+    t=open(D+slug+'.md').read(); L=t.split('\n'); i=[k for k,l in enumerate(L) if l.startswith(f'¶{para} ')][0]; assert L[i].count(after)==1,(L[i].count(after),after)
+    head='\n'.join(L[:i])+L[i][:L[i].index(after)+len(after)]; n=len(re.findall(r'\[\^\d+\]',head))+1
+    insert(slug,n,text); t=open(D+slug+'.md').read().split('\n'); a2=[l for l in t if l.startswith(f'¶{para} ')][0]
+    b=re.sub(r'\[\^\d+\]','',after); j=t.index(a2); assert a2.count(after)==1 or b==after; t[j]=a2.replace(after,after+f'[^{n}]',1); open(D+slug+'.md','w').write('\n'.join(t)); return n
