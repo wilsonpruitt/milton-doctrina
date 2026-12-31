@@ -50,6 +50,7 @@ for pair in "w1642 bim_early-english-books-1641-1700_compendium-theologi-_wolleb
 done
 echo "Authors Milton names or argues with (loci/README.md) -> raw/loci/partners/"
 mkdir -p partners && cd partners
+# The 1863 Mitford edition of the Logic, clearer to search (long s read as f): worksinverseandp07miltuoft, lines 74-9000 of the djvu text, saved as milton-logic-1863.txt
 fetch milton-logic-1672  bub_gb_cSvab-1kMDUC
 fetch placaeus-1651      bub_gb_r21H-DFmpHQC
 fetch polanus-1655       bim_early-english-books-1641-1700_polanus-armandus-_1655_ia40330110-47

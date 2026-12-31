@@ -23,6 +23,7 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 - References in modern form: `Rom. 3:24`, `1 Cor. 6:9, 10, 11`, `and 5:16`, `and v. 19`, `&c.` Keep **every** reference, in order, with the number the Latin prints. English book names: Gen. Exod. Lev. Num. Deut. Josh. Judg. Ruth 1 Sam. 2 Sam. 1 Kings 2 Kings 1 Chron. 2 Chron. Ezra Neh. Esth. Job Ps. Prov. Eccles. Song Isa. Jer. Lam. Ezek. Dan. Hos. Joel Amos Obad. Jonah Mic. Nah. Hab. Zeph. Hag. Zech. Mal. Matt. Mark Luke John Acts Rom. 1 Cor. 2 Cor. Gal. Eph. Phil. Col. 1 Thess. 2 Thess. 1 Tim. 2 Tim. Tit. Philem. Heb. James 1 Pet. 2 Pet. 1 John 2 John 3 John Jude Rev. Apocrypha: Wisd. Ecclus. Bar. 1 Macc. 2 Macc. Tob.
   Psalm and other verse numbers follow Milton's Bible (Junius–Tremellius) and may differ by one from ours; leave them.
   *Et v. 7* after another chapter can mean chapter 5, verse 7: test it against the words quoted.
+  **Chapter divisions differ too**, by up to six verses. Before calling a reference wrong, look at the page: `print/BIBLE-CHECKS.md` (2026-12-31) found that most odd numbers are his Bible's own.
   **A misprinted reference** is corrected only if the chunk's `## Notes` or `loci/` file has already established it, and always with a note: `The 1825 Latin prints "xiii. 3".`
 - **Latin that seems wrong**, with no established correction: translate what is printed, and say so in a note.
 - Greek and Hebrew stay in their script. If Milton does not explain the word, add its sense in square brackets.
