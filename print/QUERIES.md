@@ -56,3 +56,8 @@
 ## Settled 2026-12-31
 - Read on the 1825 page: *exilium* (La 32), *quin comedemus* (143), *sicubi suscitatus* (231), *ne Zacchæus* (392), *donatim* twice (327, 328) are all printed so. *eras* (490) was our slip for *cras*: corrected.
 - The `loci/` corrections above are made, or listed in `loci/FINDINGS.md` §6a.
+
+## After II.vii–x
+- HARMONISE: Heb. 12:28 *verecundia* (II.iii "modesty", II.viii "a sense of shame"); *honestas* (II.ix "decency", II.xi–xiii "honour").
+- Add to `loci/`: II.viii ¶12 (W II.8, p. 251); II.vii ¶13 (A II.15.10, p. 352); II.vii ¶4 is Ames thesis 8.
+- II.ix ¶37 1 Sam. 10:1 *annon facturus essem*; II.viii ¶24 Isa. 8:12: hard places.

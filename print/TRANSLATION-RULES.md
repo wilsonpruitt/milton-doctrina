@@ -110,6 +110,8 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | honestas · existimatio · fortunæ | honour · good name · property | added from II.xi–xiii |
 | mansuetudo · placabilitas · ultio · candor · veracitas · taciturnitas | meekness · placability · vengeance · candour · truthfulness · reticence | |
 | mendacium · dolus · correptio · increpatio | lie · deceit · correction · rebuke | |
+| verecundia · modestia · lautitia · parsimonia · ira, iracundia | a sense of shame · modesty · elegance · thrift · anger, wrath | added from II.vii–x |
+| sabbathum | Sabbath, with a capital | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 
