@@ -5,9 +5,8 @@ imprint of Wroot Labs LLC (Texas).
 
 1. WHAT IS PUBLIC DOMAIN
 
-BOTH source texts are in the public domain, and this project differs from
-the other Wroot Press editions on exactly that point: there is no fresh
-translation here.
+BOTH source texts are in the public domain. (The new English translation in
+print/ is not: see 2(f).)
 
   (a) The Latin of John Milton's De Doctrina Christiana as established in
       the editio princeps edited by Charles Richard Sumner (Cambridge,
@@ -50,6 +49,12 @@ Creative Commons Attribution-NonCommercial 4.0 International License
       explanatory prose on the site, including the About and Rights pages.
 
   (e) The site design, typography, stylesheets, and build scripts.
+
+  (f) The new English translation of the De Doctrina Christiana, made from
+      the Latin of 1825, with its preface, notes, and marking of sources, in
+      draft (the folders print/ and samples/). The passages it quotes in
+      Latin from Milton, Wolleb and Ames, and in English from Sumner, are in
+      the public domain.
 
 Item (a) is claimed as a compilation and database — the arrangement and the
 encoding, not the underlying text. Extracting the 1825 text is free (§1);
