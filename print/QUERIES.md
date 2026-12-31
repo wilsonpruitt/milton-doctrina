@@ -31,3 +31,4 @@
 - II.xvii ¶11 *cleris* must match I.xxix ¶28, "the clergy".
 - I.xxx ¶14 2 Kings 24:10 (Sumner 24:8): check in Junius–Tremellius.
 - Marks/loci: I.xxv ¶3 uses Ames I.30 thesis 15, loci file cites thesis 8: check the page.
+- I.x a ¶6 *haud scio an*: kept as plain doubt; the idiom usually leans to yes ("perhaps a sacrament"). I.viii ¶15 *quin comedemus*, read as *quid*: check the 1825 plate.
