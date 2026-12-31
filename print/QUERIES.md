@@ -27,3 +27,6 @@
 - I.viii ¶9 *sed et* read as *sedet* (Ames); ¶19 *potiuntur* as *patiuntur*, *justificaturus* as *suscitaturus*; ¶25 *a Deo* as *adeo* (our conjecture): manuscript checks, all noted.
 - I.x b ¶10: Hebrew vowel points, for the Hebrew specialist.
 - `loci/`: the horse passage is Wolleb I.6 canon xi, not xii (p. 37); II.11 canon vi reads *amor conjugalis* (worn).
+- Marks accepted from I.xxix–xxx, to add to `loci/`: I.xxx ¶10 (Ames I.34 thesis 21, p. 182), I.xxx ¶22 (Wolleb p. 5), I.xxix ¶23 (Wolleb p. 143).
+- II.xvii ¶11 *cleris* must match I.xxix ¶28, "the clergy".
+- I.xxx ¶14 2 Kings 24:10 (Sumner 24:8): check in Junius–Tremellius.
