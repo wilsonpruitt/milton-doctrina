@@ -65,3 +65,4 @@
 - II.v ¶23 *estque sacerdos*: traced to 2 Chron. 13:9 from memory; verify.
 - II.iv c ¶26: Wolleb and Milton both cite "Num. 6" for Num. 30.
 - Add to `loci/`: II.iv a ¶3 (W 224), ¶7 (W 217), ¶9 (A II.9.56, p. 307); II.v ¶2 (A II.10.11, p. 315), ¶16 (W 238), ¶19 (A 325–6).
+- II.v ¶3 *per Deum firmi* (Isa. 65:16), rendered "the steadfast God": check. II.v ¶32 *æmulatio* "jealousy": exception for 1 Cor. 10:22.
