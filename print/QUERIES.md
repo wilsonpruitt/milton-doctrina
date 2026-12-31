@@ -30,3 +30,4 @@
 - Marks accepted from I.xxix–xxx, to add to `loci/`: I.xxx ¶10 (Ames I.34 thesis 21, p. 182), I.xxx ¶22 (Wolleb p. 5), I.xxix ¶23 (Wolleb p. 143).
 - II.xvii ¶11 *cleris* must match I.xxix ¶28, "the clergy".
 - I.xxx ¶14 2 Kings 24:10 (Sumner 24:8): check in Junius–Tremellius.
+- Marks/loci: I.xxv ¶3 uses Ames I.30 thesis 15, loci file cites thesis 8: check the page.
