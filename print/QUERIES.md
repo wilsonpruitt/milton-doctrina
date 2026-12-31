@@ -20,3 +20,7 @@
 - I.i ¶6 *Quæ methodus Christiana fidem*: perhaps *Christianam*. Manuscript check.
 - I.iii ¶11 Jonah 3:5, 3:11: check the verse numbers in Junius–Tremellius.
 - ✅ I.v c ¶5 marked, 2026-12-31 (Wolleb I.2 canon iii, p. 15). Add to `loci/ddc-1-05.md`.
+- I.v g ¶4 *meminerunt*: "they remember"; perhaps *meminerint*. Manuscript check.
+- I.v j ¶4 "Isa. 63:5", the vision of Isaiah 6: kept and noted.
+- I.v f ¶7: Hebrew for Ashtaroth as printed; for the Hebrew specialist.
+- Marks accepted beyond the loci list: I.v h ¶1 (Wolleb), i ¶3 (Ames thesis 6; Wolleb p. 15), j ¶¶1–3 (Wolleb's honours). Add to `loci/ddc-1-05.md`.
