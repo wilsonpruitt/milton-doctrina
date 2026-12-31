@@ -46,3 +46,5 @@
 - Correct in `loci/ddc-2-14.md`: Wolleb prints *næschach*, not *nesech*.
 - II.xvii ¶3 *noluerit*, II.xv ¶37 *angelus Jehova*: manuscript checks, noted.
 - `tools/loci-page.sh`: the second page 258 of Wolleb is archive leaf n265.
+- HARMONISE: Rom. 6:17 *auscultare* (I.i "obey", I.xvii ¶22 "listened"): "obey". Phil. 3:15 *perfecti*: "perfect" (I.xxx has "grown").
+- Add to `loci/`: I.xx ¶4, Ames I.3 thesis 1 (p. 5), three texts in the same order.
