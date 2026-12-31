@@ -12,7 +12,7 @@
 - I.xii ¶4 *non opus unius Dei*: manuscript check. Sumner's English drops the "not".
 - I.xiii ¶15 *sine noxa*: "without offence", or "without punishment" (Sumner). In a note.
 - `loci/ddc-1-13.md`: Ames I.30 thesis 34 is on p. 160, not 155 (seen on the page).
-- *corpus animale*: I.vii "animal body", I.xi–xiii "natural". RULED: "natural" throughout, with the note that it comes from *anima*. Change I.vii after its second reading.
+- *corpus animale*: I.vii "animal body", I.xi–xiii "natural". RULED: "natural" man and life, "animal body" at 1 Cor. 15:44, noted. Done.
 - I.vi b ¶9 *mysteriorum*, probably *ministeriorum*: manuscript check.
 - I.vii ¶19 "Isa. 57:19", ¶33 "57:20": probably 57:15 and 57:16. Check in Junius–Tremellius.
 - I.vii ¶12 *numeri*; ¶23 Job 4:18 *appositurus lucem*: hard places, noted.
