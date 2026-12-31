@@ -34,3 +34,5 @@
 - I.x a ¶6 *haud scio an*: kept as plain doubt; the idiom usually leans to yes ("perhaps a sacrament"). I.viii ¶15 *quin comedemus*, read as *quid*: check the 1825 plate.
 - HARMONISE at the end: *communicatio Spiritus* (I.vi b, I.xxiv, I.xxvii a) = "sharing"; Phil. 2:13 *pro benevolentia sua* = "according to his goodwill"; repeated verses generally.
 - I.xxxi ¶12 2 Cor. "xi. 8" quotes our 11:9: check in Junius–Tremellius/Beza.
+- I.xvi b ¶13 *sicubi suscitatus*, read as *sicut* (our conjecture): check the plate and manuscript.
+- Add to `loci/`: I.xiv ¶26 (Ames I.18 thesis 22, p. 87).

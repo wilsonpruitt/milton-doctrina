@@ -97,6 +97,7 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | beneplacitum · benevola voluntas · benevolentia | good pleasure · kind will · goodwill | |
 | ditio · securitas (sign of the end) · exlex | jurisdiction · unconcern · lawless one | added from I.xxxi–xxxiii |
 | illustris adventus · pœna damni, sensus | bright coming · punishment of loss, of sense | |
+| munus · communicatio idiomatum · θεάνθρωπος | function · communication of idioms · Greek kept, [God-man] once | added from I.xiv–xvi |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 
