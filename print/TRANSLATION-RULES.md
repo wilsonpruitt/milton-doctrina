@@ -95,6 +95,8 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | obsignare · exhibitio · institutio · pravitas | seal · exhibition · instruction · crookedness | |
 | communio · communicatio | communion · sharing | |
 | beneplacitum · benevola voluntas · benevolentia | good pleasure · kind will · goodwill | |
+| ditio · securitas (sign of the end) · exlex | jurisdiction · unconcern · lawless one | added from I.xxxi–xxxiii |
+| illustris adventus · pœna damni, sensus | bright coming · punishment of loss, of sense | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 
