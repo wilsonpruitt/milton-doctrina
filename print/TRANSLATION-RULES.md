@@ -87,7 +87,7 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | malum culpæ · malum pœnæ · malitia | evil of fault · evil of punishment · wickedness | added from I.viii–x |
 | tentatio | temptation (also of trial by God) | |
 | dimittere · repudiare · torus · individua · solatium | send away · put away · bed · undivided · comfort | marriage |
-| æquitas | equity | |
+| æquitas | equity (of law); fairness (in dealings) | |
 | cœtus · sigillum · custos · fidelis | assembly · seal · guardian · one of the faithful, believer | added from I.xxix–xxx |
 | cleris (1 Pet. 5:3) | the clergy, noted | |
 | certitudo salutis · inchoatus · manere | certainty of salvation · begun · abide | added from I.xxiii–xxvi |
@@ -102,6 +102,7 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | scandalum · offendiculum · æmulatio | offence · stumbling block · emulation | |
 | pactum · pædagogus · dispensator · exhibitus | covenant · tutor · dispenser · set forth | added from I.xxvii–xxviii |
 | coalitio · stipulatio · sponsio | growing together · engagement · pledge | |
+| usura · fœnus · servus | usury · interest · servant, noted | added from II.xiv–xvii |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 
