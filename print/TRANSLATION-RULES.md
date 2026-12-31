@@ -91,7 +91,7 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | æquitas | equity (of law); fairness (in dealings) | |
 | cœtus · sigillum · custos · fidelis | assembly · seal · guardian · one of the faithful, believer | added from I.xxix–xxx |
 | cleris (1 Pet. 5:3) | the clergy, noted | |
-| certitudo salutis · inchoatus · manere | certainty of salvation · begun · abide | added from I.xxiii–xxvi |
+| certitudo salutis · inchoatus · manere | certainty of salvation · begun · remain | added from I.xxiii–xxvi |
 | deficere · excidere · recedere | fall away (of faith, fail) · fall away wholly · draw back | |
 | obsignare · exhibitio · institutio · pravitas | seal · exhibition · instruction · crookedness | |
 | communio · communicatio | communion · sharing | |
