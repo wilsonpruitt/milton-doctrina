@@ -266,6 +266,7 @@ who advised against printing, was the Remonstrant Limborch (p. 7).
 - Mark **phrases only**, never a single word. Each mark opens a numbered note under the paragraph, and the note gives the source's **whole sentence**, Latin and English, with the shared words marked.
 - **Do not set arguments out in steps.** The purpose is to show the voices, not to lay out each argument.
 - A **preface** explains that Latin word order is free, so what we trace is the dogmaticians' particular language, not exact phrases. Draft: `samples/preface-voices.md`.
+- **New translation of the whole work for print: RULED yes by Wilson, 2026-12-31.** This settles the open question in item 4. Sumner stays on the site. Latin to translate, measured the same day: 151,600 words in 72 files (65,500 of them Scripture). Cost and model await his go.
 - Samples: `samples/i-22-voices.html`, `samples/ii-17-voices.html`, both built by `samples/build.py`.
 
 ---
