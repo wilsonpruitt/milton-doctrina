@@ -112,6 +112,9 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | mendacium · dolus · correptio · increpatio | lie · deceit · correction · rebuke | |
 | verecundia · modestia · lautitia · parsimonia · ira, iracundia | a sense of shame · modesty · elegance · thrift · anger, wrath | added from II.vii–x |
 | sabbathum | Sabbath, with a capital | |
+| jusjurandum · asseveratio · petitio | oath · assertion · petition | added from II.iv–vi |
+| maledictum · convitium · probrum · contumelia | reviling · abuse · insult · affront | |
+| pytho · hariolus | medium · soothsayer | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 

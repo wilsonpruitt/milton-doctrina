@@ -61,3 +61,7 @@
 - HARMONISE: Heb. 12:28 *verecundia* (II.iii "modesty", II.viii "a sense of shame"); *honestas* (II.ix "decency", II.xi–xiii "honour").
 - Add to `loci/`: II.viii ¶12 (W II.8, p. 251); II.vii ¶13 (A II.15.10, p. 352); II.vii ¶4 is Ames thesis 8.
 - II.ix ¶37 1 Sam. 10:1 *annon facturus essem*; II.viii ¶24 Isa. 8:12: hard places.
+- II.v ¶12 2 Sam. 19:24, II.v ¶3 and II.vi ¶5: verse numbers, check in Junius–Tremellius.
+- II.v ¶23 *estque sacerdos*: traced to 2 Chron. 13:9 from memory; verify.
+- II.iv c ¶26: Wolleb and Milton both cite "Num. 6" for Num. 30.
+- Add to `loci/`: II.iv a ¶3 (W 224), ¶7 (W 217), ¶9 (A II.9.56, p. 307); II.v ¶2 (A II.10.11, p. 315), ¶16 (W 238), ¶19 (A 325–6).
