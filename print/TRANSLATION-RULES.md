@@ -93,6 +93,8 @@ One file per chunk, `print/en/<slug>.md` (slug = chunk name without `ddc-`). Fir
 | certitudo salutis · inchoatus · manere | certainty of salvation · begun · abide | added from I.xxiii–xxvi |
 | deficere · excidere · recedere | fall away (of faith, fail) · fall away wholly · draw back | |
 | obsignare · exhibitio · institutio · pravitas | seal · exhibition · instruction · crookedness | |
+| communio · communicatio | communion · sharing | |
+| beneplacitum · benevola voluntas · benevolentia | good pleasure · kind will · goodwill | |
 
 New hard words: choose, keep to the choice through the chapter, and list it at the end of your report.
 

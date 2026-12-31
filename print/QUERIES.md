@@ -32,3 +32,4 @@
 - I.xxx ¶14 2 Kings 24:10 (Sumner 24:8): check in Junius–Tremellius.
 - Marks/loci: I.xxv ¶3 uses Ames I.30 thesis 15, loci file cites thesis 8: check the page.
 - I.x a ¶6 *haud scio an*: kept as plain doubt; the idiom usually leans to yes ("perhaps a sacrament"). I.viii ¶15 *quin comedemus*, read as *quid*: check the 1825 plate.
+- HARMONISE at the end: *communicatio Spiritus* (I.vi b, I.xxiv, I.xxvii a) = "sharing"; Phil. 2:13 *pro benevolentia sua* = "according to his goodwill"; repeated verses generally.
